@@ -29,8 +29,8 @@ export const PACKS = {
     classes: {
       claude: ["DIN DJARIN", "mando"],
       codex: ["BO-KATAN", "bo-katan"],
-      opencode: ["IG-11", "ig-11"],
-      pi: ["GROGU", "grogu"],
+      opencode: ["PAZ VIZSLA", "paz-vizsla"],
+      pi: ["BOBA FETT", "boba-fett"],
     },
     other: ["THE ARMORER", "armorer"],
     tag: (id) => `PUCK-${id}`,
