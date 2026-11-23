@@ -42,7 +42,7 @@
           "type": "column",
           "size": { "px": 2 },
           "children": [],
-          "background": { "gradient": ["#5ec4e8", "#5ec4e800"], "angle": 90 }
+          "background": { "gradient": ["#94b4d0", "#94b4d000"], "angle": 90 }
         },
         {
           "id": "work-body",
@@ -61,7 +61,7 @@
                   "lone": true,
                   "background": "#0a0a0fb3",
                   "border": { "width": 1, "color": "#20202b" },
-                  "focus": { "width": 1, "color": "#5ec4e8" },
+                  "focus": { "width": 1, "color": "accent" },
                   "header": { "content": { "mod": "pane" }, "height": 30, "position": "top", "reveal": "always" }
                 }
               }

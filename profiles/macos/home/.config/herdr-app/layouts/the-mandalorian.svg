@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
   <defs>
     <linearGradient id="hologram" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#5ec4e8"/>
-      <stop offset="1" stop-color="#5ec4e8" stop-opacity="0"/>
+      <stop offset="0" stop-color="#94b4d0"/>
+      <stop offset="1" stop-color="#94b4d0" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <!-- Desert sun and Beskar helmet backdrop -->
@@ -24,21 +24,21 @@
   <circle cx="10" cy="106" r="2.5" fill="#e85858"/><rect x="16" y="104" width="26" height="4" fill="#c8c8d6"/>
   <circle cx="10" cy="118" r="2.5" fill="#78c878"/><rect x="16" y="116" width="36" height="4" fill="#c8c8d6"/>
   <circle cx="10" cy="130" r="2.5" fill="#7888a8"/><rect x="16" y="128" width="22" height="4" fill="#7888a8"/>
-  <!-- tab bar + hologram rule -->
+  <!-- tab bar + Beskar rule -->
   <rect x="65" width="255" height="14" fill="#0a0a0f"/>
   <rect x="70" y="3" width="36" height="8" rx="1" fill="#15151d"/><rect x="74" y="6" width="22" height="2" fill="#e4e4ec"/>
   <rect x="110" y="6" width="22" height="2" fill="#7888a8"/>
   <rect x="140" y="6" width="22" height="2" fill="#7888a8"/>
   <rect x="65" y="14" width="255" height="1.5" fill="url(#hologram)"/>
-  <!-- panes: focused one gets the hologram-blue edge -->
-  <rect x="70.5" y="20.5" width="120" height="164" rx="1" fill="#0a0a0f" fill-opacity="0.8" stroke="#5ec4e8"/>
+  <!-- panes: focused one gets the Beskar-blue edge -->
+  <rect x="70.5" y="20.5" width="120" height="164" rx="1" fill="#0a0a0f" fill-opacity="0.8" stroke="#94b4d0"/>
   <rect x="71" y="21" width="119" height="8" fill="#15151d"/>
   <rect x="76" y="36" width="60" height="3" fill="#2d84a8"/>
   <rect x="76" y="44" width="90" height="3" fill="#c8c8d6"/>
   <rect x="76" y="52" width="72" height="3" fill="#c8c8d6"/>
   <rect x="76" y="60" width="48" height="3" fill="#e8c070"/>
   <rect x="76" y="68" width="80" height="3" fill="#c8c8d6"/>
-  <rect x="76" y="76" width="6" height="4" fill="#5ec4e8"/>
+  <rect x="76" y="76" width="6" height="4" fill="#94b4d0"/>
   <rect x="195.5" y="20.5" width="119" height="80" rx="1" fill="#0a0a0f" fill-opacity="0.8" stroke="#20202b"/>
   <rect x="196" y="21" width="118" height="8" fill="#15151d"/>
   <rect x="200" y="36" width="70" height="3" fill="#7888a8"/>
