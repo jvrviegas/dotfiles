@@ -15,6 +15,7 @@ command -v zellij &>/dev/null && alias za="zellij a"
 if [[ "$(uname)" == "Darwin" ]]; then
   alias ipod='cd ios && pod install && cd ..'
   alias skhdr='launchctl kickstart -k "gui/$(id -u)/com.koekeishiya.skhd" && echo "skhd restarted"'
+  alias kanata-restart='sudo launchctl kickstart -k system/com.example.kanata'
 fi
 
 # Keep asdf on legacy setups, but never load it alongside Fedora/Omarchy mise.
