@@ -12,11 +12,11 @@ export const LAYOUTS = {
   hallownest: "hallownest",
   "horseshoe-overlook": "outlaws",
   "the-mandalorian": "mandalorian",
-  "longship-armory": "fjordfire",
+  "longship-armory": "viking",
 };
 
 export const PACKS = {
-  fjordfire: {
+  viking: {
     title: "LONGSHIP ARMORY",
     unit: ["RELIC", "RELICS"],
     head: { family: "Cinzel", weight: 700, size: 10.5 },

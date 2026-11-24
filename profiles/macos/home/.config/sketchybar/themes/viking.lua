@@ -1,4 +1,4 @@
--- Fjordfire — cool fjord slate with hearth-amber accents.
+-- Viking — cool fjord slate with hearth-amber accents.
 return {
  black = 0xff101a20, white = 0xffe9e0cd, grey = 0xff9cafb3,
  primary = 0xffe9ac62, on_primary = 0xff101a20,

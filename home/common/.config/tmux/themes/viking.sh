@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Fjordfire - tmux theme
+# Viking - tmux theme
 
 tmux set-option -gq status on
 tmux set-option -gq status-bg "#101A20"

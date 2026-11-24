@@ -13,6 +13,6 @@ Flow: `lib/deploy.sh:deploy_common_home()` → macOS overlay; profile files win.
 - Herdr requires its own `profiles/macos/home/.config/herdr/themes/obsidian-glass.toml`; otherwise sidebar/tabs retain the previously selected theme. Profile config provides the default; macOS switcher splices the palette and reloads the running server.
 - Wallpaper fallback gotcha: updating only `Configuration` preserves aerial providers. `profiles/macos/home/.local/bin/wallpaper-all-spaces:main()` replaces the complete choice with the image provider and clears provider-specific options. Regression: `profiles/macos/tests/test_wallpaper_all_spaces.py`.
 
-- Fjordfire uses the shared palette files; both switchers and Neovim startup loaders recognize it. Herdr GUI's `layouts/longship-armory.json` selects `fjordfire` and `mods/agent-roster/packs.js` maps the layout to its relic sprites. GUI layout selection is independent of shell theme selection.
+- Viking uses the shared palette files; both switchers and Neovim startup loaders recognize it. Herdr GUI's `layouts/longship-armory.json` selects `viking` and `mods/agent-roster/packs.js` maps the layout to its relic sprites. GUI layout selection is independent of shell theme selection.
 
 Updated: 2026-10-08

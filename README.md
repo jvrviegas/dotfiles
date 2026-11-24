@@ -97,16 +97,16 @@ Switch to one with cmd+shift+l or
 | `hallownest` | `hollow-knight` | Hunter's Journal | the Knight |
 | `horseshoe-overlook` | `red-dead-redemption-2` | The Gang | the Gunslinger |
 | `the-mandalorian` | `the-mandalorian` | Bounty Board | Din Djarin |
-| `longship-armory` | `fjordfire` | Longship Armory | Mjölnir |
+| `longship-armory` | `viking` | Longship Armory | Mjölnir |
 
-Use `theme-switch fjordfire` for the shell palette and switch to `longship-armory`
-in Herdr for the matching layout. Omarchy users can use `omarchy theme set fjordfire`.
-See the [Fjordfire palette and roster preview](previews/fjordfire.png).
+Use `theme-switch viking` for the shell palette and switch to `longship-armory`
+in Herdr for the matching layout. Omarchy users can use `omarchy theme set viking`.
+See the [Viking palette and roster preview](previews/viking.png).
 
 The agents panel is one mod, `agent-roster`, with a pack per layout in `packs.js`
 (words, fonts, characters). Its pixel-art SVGs live in `art/<pack>/`, with separate
 status overlays. Most packs use a 16×12 grid and can be regenerated with
-`tools/draw-imperial.py` or `tools/draw-packs.py`. Fjordfire uses detailed 32×32
+`tools/draw-imperial.py` or `tools/draw-packs.py`. Viking uses detailed 32×32
 source art fitted into the same roster slot.
 
 The app writes `jsconfig.json` and `gpui-kit.d.ts` into each mod folder, so they

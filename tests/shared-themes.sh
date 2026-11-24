@@ -15,7 +15,7 @@ import tomllib
 from xml.etree import ElementTree
 
 root = Path.cwd()
-themes = ('golden-gate-after-dark', 'obsidian-glass', 'obsidian-glass-vivid', 'fjordfire')
+themes = ('golden-gate-after-dark', 'obsidian-glass', 'obsidian-glass-vivid', 'viking')
 with tempfile.TemporaryDirectory() as tmp:
     home = Path(tmp)
     shutil.copytree(root / 'home/common/.config', home / '.config', symlinks=True)
@@ -47,23 +47,23 @@ with tempfile.TemporaryDirectory() as tmp:
         assert f'include themes/{theme}.conf' in (home / '.config/kitty/kitty.conf').read_text()
         assert (home / '.config/starship/starship.toml').read_bytes() == (
             home / f'.config/starship/themes/{theme}.toml').read_bytes()
-    assert "config.color_scheme = 'Fjordfire'" in (home / '.config/wezterm/wezterm.lua').read_text()
+    assert "config.color_scheme = 'Viking'" in (home / '.config/wezterm/wezterm.lua').read_text()
     assert 'accent = "#E9AC62"' in (home / '.config/herdr/config.toml').read_text()
-    subprocess.run(['bash', str(root / 'profiles/macos/home/.local/bin/theme-switch'), 'fjordfire'],
+    subprocess.run(['bash', str(root / 'profiles/macos/home/.local/bin/theme-switch'), 'viking'],
                    env=env, check=True)
 gui = root / 'profiles/macos/home/.config/herdr-app'
 layout = json.loads((gui / 'layouts/longship-armory.json').read_text())
-assert layout['theme'] == 'fjordfire' and (gui / layout['preview']).is_file()
-theme = json.loads((gui / 'themes/fjordfire.json').read_text())
-wezterm = tomllib.loads((root / 'home/common/.config/wezterm/themes/fjordfire.toml').read_text())['colors']
+assert layout['theme'] == 'viking' and (gui / layout['preview']).is_file()
+theme = json.loads((gui / 'themes/viking.json').read_text())
+wezterm = tomllib.loads((root / 'home/common/.config/wezterm/themes/viking.toml').read_text())['colors']
 assert theme['ansi'] == wezterm['ansi'] + wezterm['brights']
 assert theme['background'] == wezterm['background']
 assert theme['selection'] == wezterm['selection_bg']
 assert theme['cursor'] == wezterm['cursor_bg']
-art = gui / 'mods/agent-roster/art/fjordfire'
+art = gui / 'mods/agent-roster/art/viking'
 for sprite in ('mjolnir', 'gungnir', 'dane-axe', 'gram', 'seax'):
     for suffix in ('.svg', '-eye.svg'):
         assert ElementTree.parse(art / (sprite + suffix)).getroot().attrib['viewBox'] == '0 0 32 24'
 ElementTree.parse(art / 'emblem.svg')
-print('Shared themes: isolated switching and Fjordfire assets passed.')
+print('Shared themes: isolated switching and Viking assets passed.')
 PY

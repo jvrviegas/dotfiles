@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-THEMES=("fjordfire" "golden-gate-after-dark" "obsidian-glass" "obsidian-glass-vivid" "the-mandalorian" "the-witcher" "monokai-pro" "hollow-knight" "red-dead-redemption-2" "darth-vader" "gruvbox")
+THEMES=("viking" "golden-gate-after-dark" "obsidian-glass" "obsidian-glass-vivid" "the-mandalorian" "the-witcher" "monokai-pro" "hollow-knight" "red-dead-redemption-2" "darth-vader" "gruvbox")
 THEME_DIR="$HOME/.config/theme"
 WALLPAPER_DIR="$HOME/.config/wallpapers"
 TMUX_THEME_DIR="$HOME/.config/tmux/themes"
@@ -72,13 +72,13 @@ if [[ -f "$GHOSTTY_CONFIG" ]]; then
 fi
 
 # --- Neovim (persistent) ---
-if [[ "$THEME" != obsidian-glass && "$THEME" != obsidian-glass-vivid && "$THEME" != golden-gate-after-dark && "$THEME" != fjordfire && -f "$NVIM_INIT" ]]; then
+if [[ "$THEME" != obsidian-glass && "$THEME" != obsidian-glass-vivid && "$THEME" != golden-gate-after-dark && "$THEME" != viking && -f "$NVIM_INIT" ]]; then
   sedi "/^[[:space:]]*--/!s/vim\.cmd\.colorscheme '.*'/vim.cmd.colorscheme '${THEME}'/" "$NVIM_INIT"
 fi
 
 # --- Neovim (live - send to all running instances) ---
 NVIM_COMMAND="<Cmd>colorscheme ${THEME}<CR>"
-if [[ "$THEME" == obsidian-glass || "$THEME" == obsidian-glass-vivid || "$THEME" == golden-gate-after-dark || "$THEME" == fjordfire ]]; then
+if [[ "$THEME" == obsidian-glass || "$THEME" == obsidian-glass-vivid || "$THEME" == golden-gate-after-dark || "$THEME" == viking ]]; then
   NVIM_COMMAND="<Cmd>runtime after/plugin/obsidian-glass.lua<CR>${NVIM_COMMAND}"
 fi
 for sock in /tmp/nvim.*/0 /var/folders/*/*/T/nvim.*/0 \
@@ -107,8 +107,8 @@ fi
 # --- WezTerm ---
 WEZTERM_CONFIG="$HOME/.config/wezterm/wezterm.lua"
 if [[ -f "$WEZTERM_CONFIG" ]]; then
-  if [[ "$THEME" == fjordfire ]]; then
-    sedi "s/config.color_scheme = .*/config.color_scheme = 'Fjordfire'/" "$WEZTERM_CONFIG"
+  if [[ "$THEME" == viking ]]; then
+    sedi "s/config.color_scheme = .*/config.color_scheme = 'Viking'/" "$WEZTERM_CONFIG"
   elif [[ "$THEME" == obsidian-glass ]]; then
     sedi "s/config.color_scheme = .*/config.color_scheme = 'Obsidian Glass'/" "$WEZTERM_CONFIG"
   elif [[ "$THEME" == golden-gate-after-dark ]]; then

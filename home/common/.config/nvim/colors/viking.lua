@@ -1,8 +1,8 @@
--- Fjordfire — cool fjord slate with hearth-amber accents.
+-- Viking — cool fjord slate with hearth-amber accents.
 vim.cmd('highlight clear')
 vim.o.background = 'dark'
 vim.o.termguicolors = true
-vim.g.colors_name = 'fjordfire'
+vim.g.colors_name = 'viking'
 
 local c = {
   bg = '#101A20', panel = '#192830', selection = '#304953', muted = '#9CAFB3',

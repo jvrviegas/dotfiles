@@ -84,7 +84,7 @@ deploy_file "$PROFILE_HOME/.config/omarchy/shell.toml" "$HOME/.config/omarchy/sh
 # terminal, shell, Hyprland, tmux, Neovim, and application themes from each
 # colors.toml; the shared wallpapers are installed as theme backgrounds.
 custom_themes=(
-  fjordfire
+  viking
   the-mandalorian
   the-witcher
   hollow-knight
