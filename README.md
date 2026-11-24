@@ -86,7 +86,7 @@ All `theme-switch` palettes have a matching desktop theme. Select one with
 | ctrl+b w | `space-picker` | Search your spaces and go to one |
 
 Layouts include Office, Glass, World of Codecraft, the standard Main,
-Terminals and Win98 layouts, and the five themed layouts below.
+Terminals and Win98 layouts, and the themed layouts below.
 Switch to one with cmd+shift+l or
 `herdr-app do layout.switch '{"name":"<layout>"}'`:
 
@@ -97,12 +97,17 @@ Switch to one with cmd+shift+l or
 | `hallownest` | `hollow-knight` | Hunter's Journal | the Knight |
 | `horseshoe-overlook` | `red-dead-redemption-2` | The Gang | the Gunslinger |
 | `the-mandalorian` | `the-mandalorian` | Bounty Board | Din Djarin |
+| `longship-armory` | `fjordfire` | Longship Armory | Mjölnir |
+
+Use `theme-switch fjordfire` for the shell palette and switch to `longship-armory`
+in Herdr for the matching layout. Omarchy users can use `omarchy theme set fjordfire`.
+See the [Fjordfire palette and roster preview](previews/fjordfire.png).
 
 The agents panel is one mod, `agent-roster`, with a pack per layout in `packs.js`
-(words, fonts, characters). Each character is a 16×12 pixel SVG in `art/<pack>/`
-whose lit pixels show the status. To change the art, edit and run
-`tools/draw-imperial.py` or `tools/draw-packs.py`. Pass a path to also get
-preview sheets.
+(words, fonts, characters). Its pixel-art SVGs live in `art/<pack>/`, with separate
+status overlays. Most packs use a 16×12 grid and can be regenerated with
+`tools/draw-imperial.py` or `tools/draw-packs.py`. Fjordfire uses detailed 32×32
+source art fitted into the same roster slot.
 
 The app writes `jsconfig.json` and `gpui-kit.d.ts` into each mod folder, so they
 are not tracked. Check a mod after editing it with

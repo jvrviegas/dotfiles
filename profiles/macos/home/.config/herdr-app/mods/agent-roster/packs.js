@@ -1,5 +1,5 @@
 // Theme packs for the agent roster. The shown layout picks the pack (LAYOUTS); a pack sets the
-// panel's words, fonts, rule color and 8-bit art (art/<pack>/<sprite>.svg, 16x12 px, plus
+// panel's words, fonts, rule color and pixel art (art/<pack>/<sprite>.svg, plus
 // <sprite>-eye.svg, the pixels lit in the status color, and emblem.svg for the header).
 //
 // sections: the priority headers by status. classes: program key -> [name, sprite];
@@ -12,9 +12,32 @@ export const LAYOUTS = {
   hallownest: "hallownest",
   "horseshoe-overlook": "outlaws",
   "the-mandalorian": "mandalorian",
+  "longship-armory": "fjordfire",
 };
 
 export const PACKS = {
+  fjordfire: {
+    title: "LONGSHIP ARMORY",
+    unit: ["RELIC", "RELICS"],
+    head: { family: "Cinzel", weight: 700, size: 10.5 },
+    sub: { family: "Alegreya Sans", weight: 500, size: 11 },
+    rule: "accent",
+    sections: { blocked: "AWAITING YOU", done: "TASK DONE", working: "AT WORK", idle: "AT ANCHOR" },
+    pinned: "FLAGSHIP RELIC",
+    pinTip: "Pin this relic",
+    sortTitle: "SORT THE ARMORY",
+    empty: "The armory is quiet. Relics appear when agents report their status.",
+    classes: {
+      claude: ["MJÖLNIR", "mjolnir"],
+      codex: ["GUNGNIR", "gungnir"],
+      opencode: ["DANE AXE", "dane-axe"],
+      pi: ["GRAM", "gram"],
+    },
+    other: ["SEAX", "seax"],
+    tag: (id) => `RELIC ${id}`,
+    clock: "",
+    motion: "bob",
+  },
   mandalorian: {
     title: "BOUNTY BOARD",
     unit: ["BOUNTY", "BOUNTIES"],

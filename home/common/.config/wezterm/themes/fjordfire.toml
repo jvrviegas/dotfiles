@@ -1,0 +1,12 @@
+[metadata]
+name = "Fjordfire"
+[colors]
+background = "#101A20"
+foreground = "#E9E0CD"
+cursor_bg = "#E9AC62"
+cursor_fg = "#101A20"
+cursor_border = "#E9AC62"
+selection_bg = "#304953"
+selection_fg = "#F6F0E3"
+ansi = ["#192830", "#ED8E85", "#A6C18D", "#E9AC62", "#8BCBDA", "#C1ADD5", "#81BEB1", "#C7CBC2"]
+brights = ["#7A9199", "#F9ACA5", "#C4D8AD", "#F4C987", "#B7E0EA", "#DAC8EC", "#A9D9CF", "#F6F0E3"]

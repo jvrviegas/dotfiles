@@ -12,7 +12,7 @@ OPENBAR_SYSTEM_DIR="/usr/share/gnome-shell/extensions/openbar@neuromorph"
 
 usage() {
   printf 'Usage: %s <theme>\n' "${0##*/}" >&2
-  printf 'Themes: golden-gate-after-dark obsidian-glass obsidian-glass-vivid ' >&2
+  printf 'Themes: fjordfire golden-gate-after-dark obsidian-glass obsidian-glass-vivid ' >&2
   printf 'the-mandalorian the-witcher monokai-pro hollow-knight ' >&2
   printf 'red-dead-redemption-2 darth-vader gruvbox\n' >&2
 }
@@ -24,6 +24,14 @@ fi
 
 THEME="$1"
 case "$THEME" in
+  fjordfire)
+    black="101a20"
+    white="e9e0cd"
+    border="243740"
+    secondary="8bcbda"
+    primary="e9ac62"
+    menu_border="304953"
+    ;;
   golden-gate-after-dark)
     black="101820"
     white="e3e7ea"

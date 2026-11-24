@@ -1,5 +1,5 @@
 -- Shared theme overlay: leave the separately maintained init.lua untouched.
-local supported = { ['obsidian-glass'] = true, ['obsidian-glass-vivid'] = true, ['golden-gate-after-dark'] = true }
+local supported = { ['obsidian-glass'] = true, ['obsidian-glass-vivid'] = true, ['golden-gate-after-dark'] = true, ['fjordfire'] = true }
 local function selected()
   local f = io.open(vim.fn.expand('~/.config/theme/current'), 'r')
   if not f then return nil end
@@ -9,7 +9,7 @@ local function selected()
 end
 vim.api.nvim_create_autocmd('ColorScheme', {
   group = vim.api.nvim_create_augroup('ObsidianGlassStatusline', { clear = true }),
-  pattern = { 'obsidian-glass', 'obsidian-glass-vivid', 'golden-gate-after-dark' },
+  pattern = { 'obsidian-glass', 'obsidian-glass-vivid', 'golden-gate-after-dark', 'fjordfire' },
   callback = function(event)
     local ok, lualine = pcall(require, 'lualine')
     if ok then lualine.setup({ options = { theme = event.match } }) end

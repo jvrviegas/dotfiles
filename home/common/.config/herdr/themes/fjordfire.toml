@@ -1,0 +1,23 @@
+# Fjordfire — cool fjord slate with hearth-amber accents.
+[theme]
+name = "terminal"
+auto_switch = false
+[theme.custom]
+panel_bg = "#101A20"
+surface0 = "#192830"
+surface1 = "#243740"
+surface_dim = "#304953"
+active_row_bg = "#304953"  # active Space / focused Agent, independent of overlay0
+selection_bg = "#304953"
+overlay0 = "#7A9199"
+overlay1 = "#9CAFB3"
+subtext0 = "#E9AC62"
+text = "#E9E0CD"
+accent = "#E9AC62"
+yellow = "#E9AC62"
+green = "#A6C18D"
+red = "#ED8E85"
+blue = "#8BCBDA"
+teal = "#81BEB1"
+peach = "#E9AC62"
+mauve = "#C1ADD5"

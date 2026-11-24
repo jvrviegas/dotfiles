@@ -1,0 +1,23 @@
+# Fjordfire — cool fjord slate with hearth-amber accents.
+background = #101A20
+foreground = #E9E0CD
+cursor-color = #E9AC62
+cursor-text = #101A20
+selection-background = #304953
+selection-foreground = #F6F0E3
+palette = 0=#192830
+palette = 1=#ED8E85
+palette = 2=#A6C18D
+palette = 3=#E9AC62
+palette = 4=#8BCBDA
+palette = 5=#C1ADD5
+palette = 6=#81BEB1
+palette = 7=#C7CBC2
+palette = 8=#7A9199
+palette = 9=#F9ACA5
+palette = 10=#C4D8AD
+palette = 11=#F4C987
+palette = 12=#B7E0EA
+palette = 13=#DAC8EC
+palette = 14=#A9D9CF
+palette = 15=#F6F0E3

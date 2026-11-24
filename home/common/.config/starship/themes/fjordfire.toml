@@ -1,0 +1,18 @@
+# Fjordfire — cool fjord slate with hearth-amber accents.
+add_newline = false
+command_timeout = 1800000
+[username]
+show_always = true
+style_user = "bold #E9AC62"
+style_root = "bold #ED8E85"
+[directory]
+style = "bold #8BCBDA"
+[git_branch]
+style = "#C1ADD5"
+[git_status]
+style = "#E9AC62"
+[character]
+success_symbol = "[❯](bold #E9AC62)"
+error_symbol = "[❯](bold #ED8E85)"
+[cmd_duration]
+style = "#9CAFB3"
