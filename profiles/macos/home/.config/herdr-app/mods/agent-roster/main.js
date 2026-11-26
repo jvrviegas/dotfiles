@@ -241,7 +241,9 @@ export default class Agents extends View {
       .when(Boolean(lit), (el) => el.child(svg(`${art}-eye.svg`).absolute().left(0).top(0).w(w).h(h).text_color(lit)
         .when(status === "blocked", (e) => e.loop("opacity", { from: 0.15, to: 1, period: 500 }))
         .when(status === "working", (e) => e.loop("opacity", { from: 0.5, to: 1, period: 900 }))));
-    return div().relative().w(w).h(h).flex_none().child(body);
+    return div().relative().w(w).h(h).flex_none()
+      .when(packId() === "viking", (el) => el.rounded(3).bg(t.raised))
+      .child(body);
   }
 
   // The status glyphs for headers and escorts: ▲ needs you, ◎ working (its core pulses),
