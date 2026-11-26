@@ -3,13 +3,7 @@
   concurrent-tap-hold     yes
   allow-hardware-repeat   no
   linux-dev               /dev/input/by-path/platform-i8042-serio-0-event-kbd
-  macos-dev-names-include (
-    "Apple Internal Keyboard / Trackpad"  ;; Built-in keyboard
-    "Open use"                           ;; Magic Keyboard (Bluetooth)
-    "Magic Keyboard"                     ;; Magic Keyboard (USB)
-    "0x5EB39A83D89DAF29"                 ;; Magic Keyboard (USB hash)
-    "0x8F031650F12B76D7"                 ;; Magic Keyboard (Bluetooth hash)
-  )
+  macos-dev-names-include ("Akko Keyboard")
 )
 
 ;; Global key overrides for arrow key navigation
