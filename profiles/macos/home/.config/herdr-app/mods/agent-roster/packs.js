@@ -8,7 +8,7 @@
 
 export const LAYOUTS = {
   "death-star": "imperial",
-  "kaer-morhen": "witcher",
+  "the-witcher": "witcher-frontal",
   hallownest: "hallownest",
   "horseshoe-overlook": "outlaws",
   "the-mandalorian": "mandalorian",
@@ -82,7 +82,7 @@ export const PACKS = {
     clock: "T+",
     motion: "bob",
   },
-  witcher: {
+  "witcher-frontal": {
     title: "NOTICE BOARD",
     unit: ["CONTRACT", "CONTRACTS"],
     head: { family: "Cinzel Decorative", weight: 700, size: 10.5 }, // fonts/CinzelDecorative-Bold.ttf (OFL)

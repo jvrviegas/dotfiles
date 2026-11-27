@@ -93,7 +93,7 @@ Switch to one with cmd+shift+l or
 | Layout | Theme | Agents panel | Claude Code is |
 |---|---|---|---|
 | `death-star` | `darth-vader` | Imperial Fleet | a Star Destroyer |
-| `kaer-morhen` | `the-witcher` | Notice Board | a Wolf School medallion |
+| `the-witcher` | `the-witcher` | Notice Board | a Wolf School medallion |
 | `hallownest` | `hollow-knight` | Hunter's Journal | the Knight |
 | `horseshoe-overlook` | `red-dead-redemption-2` | The Gang | the Gunslinger |
 | `the-mandalorian` | `the-mandalorian` | Bounty Board | Din Djarin |
@@ -107,7 +107,25 @@ The agents panel is one mod, `agent-roster`, with a pack per layout in `packs.js
 (words, fonts, characters). Its pixel-art SVGs live in `art/<pack>/`, with separate
 status overlays. Most packs use a 16×12 grid and can be regenerated with
 `tools/draw-imperial.py` or `tools/draw-packs.py`. Viking uses detailed 32×32
-source art fitted into the same roster slot.
+source art fitted into the same roster slot. Witcher's five school medallions use
+hand-authored, straight-on 64×48 pixel art, fitted into the same slot. All five
+share Wolf's frontal viewpoint. `witcher-frontal` is the
+pack/art namespace (separate from the `the-witcher` desktop theme).
+Silhouettes, metal facets, mouths, fangs and eye clusters are authored in
+`tools/witcher_art.py`; photos are visual references only, never sampled or
+filtered into sprites. Regenerate SVGs offline with `tools/draw-packs.py`
+(Python standard library only). Photo credits live in
+`tools/witcher_sources/references.json`.
+Wolf/Cat reference official CDPR replicas; Griffin/Viper/Bear reference third-party
+replicas. Viper uses the pictured open-jaw design, not Letho's twin-serpent variant.
+These are adaptations of particular replicas, not exact in-game assets.
+See the [Witcher medallion preview](previews/witcher.png): rows are Wolf, Cat,
+Griffin, Viper and Bear; columns are working, blocked, done and idle.
+Its eyes pulse while hunting; the medallion trembles subtly.
+The desktop palette uses cold steel, amber focus and muted potion-green success,
+with darker terminal surfaces for readability. Shell palettes are unchanged.
+Run its asset-regeneration, status-mask and contrast checks with
+`python3 profiles/macos/tests/test_witcher_roster.py`.
 
 The app writes `jsconfig.json` and `gpui-kit.d.ts` into each mod folder, so they
 are not tracked. Check a mod after editing it with

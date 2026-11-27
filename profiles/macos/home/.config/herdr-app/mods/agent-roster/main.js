@@ -1,5 +1,5 @@
 // Agent roster: the agents list dressed by a theme pack (packs.js) chosen by the shown layout:
-// the Imperial Fleet (death-star), the Witcher notice board (kaer-morhen), Hollow Knight's
+// the Imperial Fleet (death-star), the Witcher notice board (the-witcher), Hollow Knight's
 // Hunter's Journal (hallownest), the Red Dead gang (horseshoe-overlook).
 // Cloned from Herdr's `agents` mod; same grouping, sorting, pins and sub-agent trees.
 // Each agent is an 8-bit character picked by its program; its lit pixels (cockpit, eyes,
@@ -27,7 +27,7 @@ const MOTIONS = {
   bob: (el, s) => el.loop("top", { from: 0, to: -s, period: 1200 }),
   float: (el, s) => el.loop("top", { from: 0, to: -s, period: 2400 }),
   gallop: (el, s) => el.loop("top", { from: 0, to: -s, period: 420 }),
-  hum: (el, s) => el.loop("left", { from: -s / 2, to: s / 2, period: 160 }),
+  hum: (el, s) => el.loop("left", { from: -s / 4, to: s / 4, period: 280 }),
 };
 
 const RECT = () => PathBuilder.fill().move_to("0%", "0%").line_to("100%", "0%").line_to("100%", "100%").line_to("0%", "100%").close().build();

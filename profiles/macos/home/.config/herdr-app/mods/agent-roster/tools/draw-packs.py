@@ -3,32 +3,11 @@
 # the pack's header emblem.svg.
 # Usage: python3 draw-packs.py [preview-folder]   (writes art-<pack>.png sheets there)
 import sys, struct, zlib, pathlib
+from witcher_art import WITCHER
 root = pathlib.Path(__file__).resolve().parent.parent / "art"
 previews = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else None
 PACKS = {
- "witcher": {
-  "bg": "#0b0f12", "status": ["#e0b85f", "#d75f4f", "#8fcf4f"],
-  "pal": {"h": "#e8e4d8", "l": "#c1bbaa", "s": "#9a948a", "d": "#5e5a52", "k": "#1b2428", "e": "#0b0f12",
-          "a": "#d89a2b", "r": "#b84a42"},
-  "sprites": {
-   "wolf": ["..l..........l..", ".lsl........lsl.", ".lssl......lssl.", ".lsssllllllsssl.",
-            "..lssssssssssl..", "..lseesssseesl..", "...lssshhsssl...", "...lsddhhddsl...",
-            "....lsdhhdsl....", "....ldkkkkdl....", ".....lhkkhl.....", "......lddl......"],
-   "cat":  ["..l..........l..", "..ll........ll..", "..lsl......lsl..", "..lssllllllssl..",
-            ".lssssssssssssl.", ".lsseesssseessl.", ".lsssssddsssssl.", "h.lssssddssssl.h",
-            ".h.lssskksssl.h.", "...lssssssssl...", "....llssssll....", "......llll......"],
-   "griffin": ["...ll......ll...", "..lsl......lsl..", "..lssl....lssl..", "..lsssllllsssl..",
-            ".lssssssssssssl.", ".lsseesssseessl.", ".lssssaaaassssl.", "..lsssaaaasssl..",
-            "...lssaaaassl...", "....lsdaadsl....", ".....lsaasl.....", ".......aa......."],
-   "viper": ["....llllllll....", "...lssssssssl...", "..lssshhhhsssl..", ".leessddddsseel.",
-            ".lssssshhsssssl.", "..lssddssddssl..", "...lssssssssl...", "....lsshhssl....",
-            ".....lsddsl.....", "......lssl......", "......hkkh......", "......r..r......"],
-   "bear": ["..ll........ll..", ".lssl......lssl.", ".lsdsllllllsdsl.", "..lssssssssssl..",
-            ".lssssssssssssl.", ".lsseesssseessl.", ".lssssshhsssssl.", "..lssshhhhsssl..",
-            "..lsssdkkdsssl..", "...lsshhhhssl...", "....lssssssl....", ".....llllll....."],
-  },
-  "emblem": '<path d="M12 1l1.6 3v11h-3.2V4z M6 15h12v2.2H6z M10.9 17.2h2.2v3.6h-2.2z"/><circle cx="12" cy="22" r="1.6"/>',
- },
+ "witcher-frontal": WITCHER,
  "hallownest": {
   "bg": "#0d0d14", "status": ["#f0dc8a", "#d95f74", "#8ae6d0"],
   "pal": {"w": "#f4f1ff", "p": "#c8c3e0", "e": "#0d0d14", "c": "#3a3a56", "b": "#55557a",

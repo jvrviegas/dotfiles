@@ -7,19 +7,19 @@
     16
   ],
   "theme": "the-witcher",
-  "preview": "layouts/kaer-morhen.svg",
+  "preview": "layouts/the-witcher.svg",
   "background": {
-    "image": "backgrounds/the-witcher.jpg",
+    "image": "backgrounds/the-witcher-moonlit.jpg",
     "fit": "cover"
   },
   "terminal_padding": [
     14,
     12
   ],
-  "terminal_opacity": 0.55,
+  "terminal_opacity": 0.65,
   "divider": {
     "width": 1,
-    "color": "#423522"
+    "color": "#29373e"
   },
   "children": [
     {
@@ -113,8 +113,8 @@
           "children": [],
           "background": {
             "gradient": [
-              "#e0b85f",
-              "#e0b85f00"
+              "#d6ab59",
+              "#d6ab5900"
             ],
             "angle": 90
           }
@@ -134,14 +134,14 @@
                   "gap": 10,
                   "radius": 2,
                   "lone": true,
-                  "background": "#0b0f12b3",
+                  "background": "#0b0f12cc",
                   "border": {
                     "width": 1,
-                    "color": "#2a363b"
+                    "color": "#29373e"
                   },
                   "focus": {
                     "width": 1,
-                    "color": "#d89a2b"
+                    "color": "accent"
                   },
                   "header": {
                     "content": {

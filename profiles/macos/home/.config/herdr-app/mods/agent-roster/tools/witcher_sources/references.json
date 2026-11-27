@@ -1,0 +1,69 @@
+{
+  "grid": [
+    64,
+    48
+  ],
+  "references": {
+    "wolf": {
+      "credit": "CD PROJEKT RED Gear Store — official Wolf School replica",
+      "page": "https://gear.cdprojektred.com/products/the-witcher-wolf-school-medallion",
+      "image": "https://cdn.shopify.com/s/files/1/0782/7262/6968/products/Grid2_060dc4e2-b91f-4f06-8beb-fc62edc649f0.jpg?v=1696622177",
+      "file": "wolf.jpg",
+      "crop": [
+        320,
+        640,
+        530,
+        800
+      ]
+    },
+    "cat": {
+      "credit": "CD PROJEKT RED Gear Store — official Cat School replica",
+      "page": "https://eu.gear.cdprojektred.com/products/the-witcher-cat-school-medallion",
+      "image": "https://cdn.shopify.com/s/files/1/0686/5643/1404/files/GRID-1_d1ae7db1-026e-4580-baf3-9b702ba507b8.png?v=1753824043",
+      "file": "cat.png",
+      "crop": [
+        130,
+        380,
+        540,
+        810
+      ]
+    },
+    "griffin": {
+      "credit": "Mastenarium / imago — third-party Griffin School replica",
+      "page": "https://www.imagotribe.eu/witcher-medallion-griffin-school",
+      "image": "https://img.imago.cz/zaklinacsky-medailon-skola-gryfa-69134b84422fc/zaklinacsky-medailon-skola-gryfa-69134b84422fc-1000x1000.webp",
+      "file": "griffin.webp",
+      "crop": [
+        155,
+        490,
+        590,
+        900
+      ]
+    },
+    "viper": {
+      "credit": "Mastenarium / imago — third-party open-jaw Viper replica (not Letho's twin-serpent version)",
+      "page": "https://www.imagotribe.eu/witcher-medallion-school-of-the-viper",
+      "image": "https://img.imago.cz/zaklinacsky-medailon-skola-zmije-6913519c4a712/zaklinacsky-medailon-skola-zmije-6913519c4a712-1000x1000.webp",
+      "file": "viper.webp",
+      "crop": [
+        205,
+        490,
+        565,
+        930
+      ]
+    },
+    "bear": {
+      "credit": "Mastenarium / imago — third-party Bear School replica",
+      "page": "https://www.imago.cz/zaklinacsky-medailon-skola-medveda",
+      "image": "https://img.imago.cz/zaklinacsky-medailon-skola-medveda-69159223a80a5/zaklinacsky-medailon-skola-medveda-69159223a80a5-1000x1000.webp",
+      "file": "bear.webp",
+      "crop": [
+        200,
+        540,
+        610,
+        1000
+      ]
+    }
+  },
+  "method": "Hand-authored pixel geometry and palette clusters; photos are visual references only. No image sampling."
+}
