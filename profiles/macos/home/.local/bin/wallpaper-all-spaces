@@ -2,13 +2,15 @@
 """
 Set the given wallpaper on all Mission Control spaces.
 
-Writes the image into every Desktop node of the wallpaper store
+Uses a content-versioned image copy to avoid macOS's same-path image cache.
+Writes that image into every Desktop node of the wallpaper store
 (Spaces/*/Default, Spaces/*/Displays/*, Displays/*, SystemDefault),
 then restarts WallpaperAgent and Dock so neither pushes stale
 in-memory state back over the file.
 
 Usage: wallpaper-all-spaces /path/to/image.jpg
 """
+import hashlib
 import os
 import pathlib
 import plistlib
@@ -26,9 +28,20 @@ def main():
         print(f"Usage: {os.path.basename(sys.argv[0])} /path/to/image", file=sys.stderr)
         sys.exit(1)
 
+    # macOS can keep showing cached pixels when a file is replaced in place.
+    # A content-derived URL changes only when the image itself changes.
+    image = pathlib.Path(sys.argv[1]).resolve()
+    content = image.read_bytes()
+    revision = hashlib.sha256(content).hexdigest()[:16]
+    cache = pathlib.Path(os.environ.get("XDG_CACHE_HOME", pathlib.Path.home() / ".cache")) / "dotfiles" / "wallpapers"
+    cache.mkdir(parents=True, exist_ok=True)
+    cached_image = cache / f"{image.stem}-{revision}{image.suffix}"
+    if not cached_image.is_file():
+        cached_image.write_bytes(content)
+
     config = plistlib.dumps({
         "type": "imageFile",
-        "url": {"relative": pathlib.Path(sys.argv[1]).resolve().as_uri()},
+        "url": {"relative": cached_image.resolve().as_uri()},
     })
 
     with open(PLIST_PATH, "rb") as f:
